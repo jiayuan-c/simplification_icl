@@ -1,0 +1,23 @@
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# ===== Experiments / Outputs =====
+results/
+outputs/
+logs/
+wandb/
+*.log
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
