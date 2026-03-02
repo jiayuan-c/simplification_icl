@@ -1,0 +1,32 @@
+# ===== IDE =====
+../.idea/
+.vscode/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# ===== Experiments / Outputs =====
+artifacts/
+results/
+logs/
+wandb/
+figures/
+*.log
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Chinese Tokenizer =====
+stanford-corenlp-4.5.10/
+*.jar
+*.zip
+
+# ===== External Dependencies =====
+external/
