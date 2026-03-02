@@ -1,0 +1,3 @@
+[submodule "external/metric_icl"]
+	path = external/metric_icl
+	url = https://github.com/GGLAB-KU/metric-based-in-context-learning.git
